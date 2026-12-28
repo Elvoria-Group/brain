@@ -1,0 +1,30 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Second Brain</title><link rel="manifest" href="manifest.json"><link rel="icon" href="icon-192.png"><meta name="theme-color" content="#000000">
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;background:#000;color:#fff;font:16px/1.45 system-ui,sans-serif;padding:env(safe-area-inset-top) 14px 90px}
+h1{font-size:1.4rem}input,textarea,select,button{font:inherit;color:#fff;background:#141619;border:1px solid #3a4047;border-radius:10px;padding:10px;max-width:100%}
+input:not([type=color],[type=checkbox]),textarea{width:100%;margin:4px 0}
+button.p{background:#39ff6a;color:#000;border:0;font-weight:700}
+article{border-left:3px solid #b8bfc6;background:#141619;border-radius:8px;padding:10px;margin:8px 0;overflow-wrap:anywhere}
+small{color:#b8bfc6}img{max-width:100%;border-radius:8px}a{color:#39ff6a;display:block}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#0d0f11;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;border:0;background:none;font-size:.72rem;padding:8px 0;color:#b8bfc6}nav button.on{color:#39ff6a}
+svg{width:100%;height:60vh;background:#0a0b0d;border-radius:14px;touch-action:none}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+button,select,input:not([type=checkbox]){min-height:52px;border-radius:14px}
+button{padding:12px 18px;font-weight:600}button:active{transform:scale(.97)}
+body{font-size:17px;padding-bottom:calc(120px + env(safe-area-inset-bottom))}
+article{padding:14px}article b[data-open]{font-size:1.15rem;display:block}h3{margin:8px 0 4px}
+nav{padding:8px 6px calc(10px + env(safe-area-inset-bottom));border-top:1px solid #2a2f35}
+nav button{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:66px;font-size:.82rem;padding:6px 0}
+nav svg{width:28px;height:28px;background:none;border-radius:0;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+nav button.on{background:#14301c}
+nav [data-v=Neu] svg{width:40px;height:40px;background:#39ff6a;color:#000;border-radius:50%;padding:7px;stroke-width:3}
+.big{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.big button{min-height:72px}
+.wl{min-height:0;padding:2px 8px;border:0;border-radius:8px;color:#39ff6a}
+summary{padding:14px;background:#141619;border-radius:14px;margin:6px 0;font-weight:700}
+details button{display:block;width:100%;text-align:left;margin:6px 0}
+#v>svg{height:62vh}
+</style></head><body><main id="v"></main><nav id="n"></nav><script src="app.js"></script></body></html>
